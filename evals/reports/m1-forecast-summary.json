@@ -1,0 +1,65 @@
+{
+  "classification": "measured public-data benchmark",
+  "dataset": "Dingdong-Inc/FreshRetailNet-50K",
+  "sample": "first 100 training rows",
+  "series": "0:0:38",
+  "split_policy": "last 14 observations held out chronologically; only training observations are passed to forecasters; no model selection is performed",
+  "train_count": 76,
+  "test_count": 14,
+  "train_end": "2024-06-11",
+  "test_start": "2024-06-12",
+  "test_actual_sum": 6.1,
+  "test_zero_sales_count": 4,
+  "stockout_train_count": 30,
+  "model_configurations": {
+    "seasonal_naive": {
+      "season": 7
+    },
+    "rolling_mean": {
+      "window": 7,
+      "exclude_stockouts": false
+    },
+    "stockout_aware_rolling_mean": {
+      "window": 7,
+      "exclude_stockouts": true
+    },
+    "damped_trend": {
+      "window": 14,
+      "damping": 0.8,
+      "exclude_stockouts": true
+    }
+  },
+  "metrics": {
+    "seasonal_naive": {
+      "mae": 0.5785714285714285,
+      "wape": 1.3278688524590163,
+      "bias": 1.3278688524590163,
+      "count": 14
+    },
+    "rolling_mean": {
+      "mae": 1.0030612244897958,
+      "wape": 2.3021077283372366,
+      "bias": 1.3278688524590163,
+      "count": 14
+    },
+    "stockout_aware_rolling_mean": {
+      "mae": 0.9112244897959184,
+      "wape": 2.0913348946135835,
+      "bias": 1.032786885245902,
+      "count": 14
+    },
+    "damped_trend": {
+      "mae": 1.117560108191577,
+      "wape": 2.5648920515872256,
+      "bias": 1.7637114056948293,
+      "count": 14
+    }
+  },
+  "zero_actual_policy": "WAPE and normalized bias are null when actual sales sum to zero; MAE and count remain defined.",
+  "limitations": [
+    "Normalized observed sales are evaluated, not latent customer demand.",
+    "This 100-row convenience sample contains only one complete evaluation series and is too small for model-selection claims.",
+    "Stockout-aware mean excludes censored days; it does not reconstruct latent demand.",
+    "High relative error is amplified by low observed test volume and may also reflect intermittency and stockout censoring."
+  ]
+}

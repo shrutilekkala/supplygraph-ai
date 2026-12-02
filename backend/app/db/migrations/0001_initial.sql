@@ -1,0 +1,8 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE product (id TEXT PRIMARY KEY, sku TEXT NOT NULL UNIQUE, name TEXT NOT NULL, unit TEXT NOT NULL, unit_cost_cents INTEGER NOT NULL CHECK(unit_cost_cents >= 0), margin_cents INTEGER NOT NULL CHECK(margin_cents >= 0), case_pack INTEGER NOT NULL CHECK(case_pack > 0));
+CREATE TABLE supplier (id TEXT PRIMARY KEY, name TEXT NOT NULL, location TEXT NOT NULL, lead_days INTEGER NOT NULL CHECK(lead_days >= 0), active INTEGER NOT NULL CHECK(active IN (0,1)));
+CREATE TABLE facility (id TEXT PRIMARY KEY, type TEXT NOT NULL CHECK(type IN ('factory','warehouse')), name TEXT NOT NULL, timezone TEXT NOT NULL, capacity_units INTEGER NOT NULL CHECK(capacity_units > 0));
+CREATE TABLE inventory (facility_id TEXT NOT NULL REFERENCES facility(id), sku TEXT NOT NULL REFERENCES product(sku), on_hand INTEGER NOT NULL CHECK(on_hand >= 0), reserved INTEGER NOT NULL CHECK(reserved >= 0 AND reserved <= on_hand), safety_stock INTEGER NOT NULL CHECK(safety_stock >= 0), version INTEGER NOT NULL CHECK(version > 0), PRIMARY KEY(facility_id, sku));
+CREATE TABLE purchase_order (id TEXT PRIMARY KEY, supplier_id TEXT NOT NULL REFERENCES supplier(id), destination_id TEXT NOT NULL REFERENCES facility(id), status TEXT NOT NULL, version INTEGER NOT NULL CHECK(version > 0));
+CREATE TABLE po_line (id TEXT PRIMARY KEY, po_id TEXT NOT NULL REFERENCES purchase_order(id), sku TEXT NOT NULL REFERENCES product(sku), ordered_qty INTEGER NOT NULL CHECK(ordered_qty > 0), received_qty INTEGER NOT NULL CHECK(received_qty >= 0 AND received_qty <= ordered_qty), agreed_unit_cost_cents INTEGER NOT NULL CHECK(agreed_unit_cost_cents >= 0), due_day TEXT NOT NULL);
+

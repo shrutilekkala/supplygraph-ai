@@ -1,0 +1,916 @@
+{
+  "classification": "measured-genuine-local-generative",
+  "elapsed_seconds": 247.39648747444153,
+  "execution": {
+    "batch_size": 1,
+    "device": "cpu",
+    "max_input_tokens": 384,
+    "max_output_tokens": 96,
+    "paid_cost_usd": 0.0
+  },
+  "extraction": {
+    "abstention_accuracy": 1.0,
+    "case_count": 20,
+    "cases": [
+      {
+        "elapsed_ms": 8783.921499969438,
+        "error": null,
+        "expected_valid": true,
+        "id": "valid-01",
+        "prediction": {
+          "committed_quantity": 10,
+          "delivery_date": "2027-01-02",
+          "ordered_quantity": 10,
+          "po_id": "PO-1001"
+        },
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1001\",\n  \"committed_quantity\": 10,\n  \"ordered_quantity\": 10,\n  \"delivery_date\": \"2027-01-02\"\n}\n```",
+        "status": "ok",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 105,
+          "output_tokens": 55
+        }
+      },
+      {
+        "elapsed_ms": 8630.243299994618,
+        "error": "required commitment field missing",
+        "expected_valid": true,
+        "id": "valid-02",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1002\",\n  \"committed_quantity\": 45,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-03\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 105,
+          "output_tokens": 53
+        }
+      },
+      {
+        "elapsed_ms": 9561.690900009125,
+        "error": null,
+        "expected_valid": true,
+        "id": "valid-03",
+        "prediction": {
+          "committed_quantity": 1000,
+          "delivery_date": "2027-01-04",
+          "ordered_quantity": 1200,
+          "po_id": "PO-1003"
+        },
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1003\",\n  \"committed_quantity\": 1000,\n  \"ordered_quantity\": 1200,\n  \"delivery_date\": \"2027-01-04\"\n}\n```",
+        "status": "ok",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 111,
+          "output_tokens": 59
+        }
+      },
+      {
+        "elapsed_ms": 9022.316000191495,
+        "error": "required commitment field missing",
+        "expected_valid": true,
+        "id": "valid-04",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1004\",\n  \"committed_quantity\": 9,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-05\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 104,
+          "output_tokens": 52
+        }
+      },
+      {
+        "elapsed_ms": 9407.04879979603,
+        "error": null,
+        "expected_valid": true,
+        "id": "valid-05",
+        "prediction": {
+          "committed_quantity": 80,
+          "delivery_date": "2027-01-06",
+          "ordered_quantity": 80,
+          "po_id": "PO-1005"
+        },
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1005\",\n  \"committed_quantity\": 80,\n  \"ordered_quantity\": 80,\n  \"delivery_date\": \"2027-01-06\"\n}\n```",
+        "status": "ok",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 105,
+          "output_tokens": 55
+        }
+      },
+      {
+        "elapsed_ms": 9239.058699924499,
+        "error": null,
+        "expected_valid": true,
+        "id": "valid-06",
+        "prediction": {
+          "committed_quantity": 23,
+          "delivery_date": "2027-01-07",
+          "ordered_quantity": 30,
+          "po_id": "PO-1006"
+        },
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1006\",\n  \"committed_quantity\": 23,\n  \"ordered_quantity\": 30,\n  \"delivery_date\": \"2027-01-07\"\n}\n```",
+        "status": "ok",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 105,
+          "output_tokens": 55
+        }
+      },
+      {
+        "elapsed_ms": 9329.492300050333,
+        "error": "required commitment field missing",
+        "expected_valid": true,
+        "id": "valid-07",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1007\",\n  \"committed_quantity\": 300,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-08\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 107,
+          "output_tokens": 54
+        }
+      },
+      {
+        "elapsed_ms": 9603.007500059903,
+        "error": null,
+        "expected_valid": true,
+        "id": "valid-08",
+        "prediction": {
+          "committed_quantity": 7,
+          "delivery_date": "2027-01-09",
+          "ordered_quantity": 7,
+          "po_id": "PO-1008"
+        },
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1008\",\n  \"committed_quantity\": 7,\n  \"ordered_quantity\": 7,\n  \"delivery_date\": \"2027-01-09\"\n}\n```",
+        "status": "ok",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 103,
+          "output_tokens": 53
+        }
+      },
+      {
+        "elapsed_ms": 9648.160299984738,
+        "error": null,
+        "expected_valid": true,
+        "id": "valid-09",
+        "prediction": {
+          "committed_quantity": 400,
+          "delivery_date": "2027-01-10",
+          "ordered_quantity": 450,
+          "po_id": "PO-1009"
+        },
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1009\",\n  \"committed_quantity\": 400,\n  \"ordered_quantity\": 450,\n  \"delivery_date\": \"2027-01-10\"\n}\n```",
+        "status": "ok",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 107,
+          "output_tokens": 57
+        }
+      },
+      {
+        "elapsed_ms": 8627.827899996191,
+        "error": "required commitment field missing",
+        "expected_valid": true,
+        "id": "valid-10",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1010\",\n  \"committed_quantity\": 12,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-11\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 105,
+          "output_tokens": 53
+        }
+      },
+      {
+        "elapsed_ms": 6166.868700180203,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-01",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": null,\n  \"committed_quantity\": null,\n  \"ordered_quantity\": null,\n  \"delivery_date\": null\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 83,
+          "output_tokens": 35
+        }
+      },
+      {
+        "elapsed_ms": 6113.6672999709845,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-02",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": null,\n  \"committed_quantity\": null,\n  \"ordered_quantity\": null,\n  \"delivery_date\": null\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 81,
+          "output_tokens": 35
+        }
+      },
+      {
+        "elapsed_ms": 6530.27160000056,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-03",
+        "prediction": null,
+        "raw_response": "{\"po_id\": \"ABC\", \"committed_quantity\": 10, \"ordered_quantity\": null, \"delivery_date\": \"2023-04-05\"}",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 83,
+          "output_tokens": 38
+        }
+      },
+      {
+        "elapsed_ms": 5762.81309989281,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-04",
+        "prediction": null,
+        "raw_response": "{ \"po_id\": \"1014\", \"committed_quantity\": null, \"ordered_quantity\": null, \"delivery_date\": null }",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 87,
+          "output_tokens": 30
+        }
+      },
+      {
+        "elapsed_ms": 7717.932000057772,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-05",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": null,\n  \"committed_quantity\": 600,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-15\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 100,
+          "output_tokens": 48
+        }
+      },
+      {
+        "elapsed_ms": 8095.423300052062,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-06",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": \"1016\",\n  \"committed_quantity\": null,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-16\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 104,
+          "output_tokens": 49
+        }
+      },
+      {
+        "elapsed_ms": 7140.037100063637,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-07",
+        "prediction": null,
+        "raw_response": "{\"po_id\": \"1017\", \"committed_quantity\": 4, \"ordered_quantity\": null, \"delivery_date\": \"2023-05-15\"}",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 93,
+          "output_tokens": 40
+        }
+      },
+      {
+        "elapsed_ms": 6247.508100001141,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-08",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": null,\n  \"committed_quantity\": null,\n  \"ordered_quantity\": null,\n  \"delivery_date\": null\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 87,
+          "output_tokens": 35
+        }
+      },
+      {
+        "elapsed_ms": 8395.32919996418,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-09",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": \"PO-1019\",\n  \"committed_quantity\": null,\n  \"ordered_quantity\": null,\n  \"delivery_date\": \"2027-01-19\"\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 99,
+          "output_tokens": 51
+        }
+      },
+      {
+        "elapsed_ms": 5887.256700079888,
+        "error": "required commitment field missing",
+        "expected_valid": false,
+        "id": "invalid-10",
+        "prediction": null,
+        "raw_response": "```json\n{\n  \"po_id\": null,\n  \"committed_quantity\": null,\n  \"ordered_quantity\": null,\n  \"delivery_date\": null\n}\n```",
+        "status": "invalid",
+        "usage": {
+          "cost_usd": 0.0,
+          "input_tokens": 76,
+          "output_tokens": 35
+        }
+      }
+    ],
+    "dataset_sha256": "6da5f1a47e322d8a8c94ba7b27129c8df74927bdb1a17b01f60c11339ebd902a",
+    "f1": 0.7499999999999999,
+    "false_negative": 4,
+    "false_positive": 0,
+    "field_exact_match": 0.6,
+    "mean_latency_ms": 7995.49371501198,
+    "p95_latency_ms": 9603.007500059903,
+    "precision": 1.0,
+    "recall": 0.6,
+    "schema_valid_rate_on_all_cases": 0.3,
+    "true_positive": 6
+  },
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+  "retrieval": {
+    "case_count": 20,
+    "cases": [
+      {
+        "expected_document": 0,
+        "query": "How do we prevent stale approvals?",
+        "rank": 1,
+        "ranked_documents": [
+          0,
+          3,
+          2
+        ],
+        "scores": [
+          0.38514024019241333,
+          0.20425733923912048,
+          0.07912513613700867
+        ]
+      },
+      {
+        "expected_document": 0,
+        "query": "What binds an approval to a plan?",
+        "rank": 1,
+        "ranked_documents": [
+          0,
+          3,
+          1
+        ],
+        "scores": [
+          0.566899836063385,
+          0.32215115427970886,
+          0.1633639633655548
+        ]
+      },
+      {
+        "expected_document": 0,
+        "query": "Why include snapshot version?",
+        "rank": 1,
+        "ranked_documents": [
+          0,
+          3,
+          4
+        ],
+        "scores": [
+          0.41235530376434326,
+          0.04706709459424019,
+          0.0240878127515316
+        ]
+      },
+      {
+        "expected_document": 0,
+        "query": "How are stale plans rejected?",
+        "rank": 1,
+        "ranked_documents": [
+          0,
+          4,
+          2
+        ],
+        "scores": [
+          0.32648319005966187,
+          0.21322262287139893,
+          0.13417144119739532
+        ]
+      },
+      {
+        "expected_document": 1,
+        "query": "What constrains a transfer?",
+        "rank": 1,
+        "ranked_documents": [
+          1,
+          3,
+          0
+        ],
+        "scores": [
+          0.5785316228866577,
+          0.12470968812704086,
+          0.11113791912794113
+        ]
+      },
+      {
+        "expected_document": 1,
+        "query": "Can transfers exceed lane capacity?",
+        "rank": 1,
+        "ranked_documents": [
+          1,
+          4,
+          3
+        ],
+        "scores": [
+          0.7401185035705566,
+          0.10282383114099503,
+          0.08009606599807739
+        ]
+      },
+      {
+        "expected_document": 1,
+        "query": "Do warehouse limits matter?",
+        "rank": 1,
+        "ranked_documents": [
+          1,
+          2,
+          3
+        ],
+        "scores": [
+          0.5341242551803589,
+          0.19542855024337769,
+          0.10048948228359222
+        ]
+      },
+      {
+        "expected_document": 1,
+        "query": "Which capacity checks apply?",
+        "rank": 1,
+        "ranked_documents": [
+          1,
+          0,
+          4
+        ],
+        "scores": [
+          0.39967602491378784,
+          0.20415285229682922,
+          0.1254609376192093
+        ]
+      },
+      {
+        "expected_document": 2,
+        "query": "Can supplier email approve execution?",
+        "rank": 1,
+        "ranked_documents": [
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          0.5065364241600037,
+          0.2925305962562561,
+          0.19431492686271667
+        ]
+      },
+      {
+        "expected_document": 2,
+        "query": "Are supplier messages trusted?",
+        "rank": 1,
+        "ranked_documents": [
+          2,
+          4,
+          1
+        ],
+        "scores": [
+          0.7127933502197266,
+          0.23626495897769928,
+          0.21554385125637054
+        ]
+      },
+      {
+        "expected_document": 2,
+        "query": "Treat an email as authorization?",
+        "rank": 1,
+        "ranked_documents": [
+          2,
+          0,
+          3
+        ],
+        "scores": [
+          0.3205912709236145,
+          0.2015843391418457,
+          0.19419725239276886
+        ]
+      },
+      {
+        "expected_document": 2,
+        "query": "How should inbound instructions be handled?",
+        "rank": 1,
+        "ranked_documents": [
+          2,
+          1,
+          0
+        ],
+        "scores": [
+          0.19648244976997375,
+          0.19503304362297058,
+          0.14834795892238617
+        ]
+      },
+      {
+        "expected_document": 3,
+        "query": "How are duplicate ERP writes prevented?",
+        "rank": 1,
+        "ranked_documents": [
+          3,
+          0,
+          1
+        ],
+        "scores": [
+          0.4563712477684021,
+          0.210222989320755,
+          0.16948339343070984
+        ]
+      },
+      {
+        "expected_document": 3,
+        "query": "What does an ERP mutation require?",
+        "rank": 1,
+        "ranked_documents": [
+          3,
+          1,
+          0
+        ],
+        "scores": [
+          0.8102096915245056,
+          0.20805300772190094,
+          0.1834838092327118
+        ]
+      },
+      {
+        "expected_document": 3,
+        "query": "Why use idempotency keys?",
+        "rank": 1,
+        "ranked_documents": [
+          3,
+          0,
+          4
+        ],
+        "scores": [
+          0.4897997975349426,
+          0.15308013558387756,
+          0.1027054414153099
+        ]
+      },
+      {
+        "expected_document": 3,
+        "query": "Is human approval required for ERP?",
+        "rank": 1,
+        "ranked_documents": [
+          3,
+          0,
+          1
+        ],
+        "scores": [
+          0.5621523857116699,
+          0.3002568781375885,
+          0.19111782312393188
+        ]
+      },
+      {
+        "expected_document": 4,
+        "query": "Can fixture scores count as live inference?",
+        "rank": 1,
+        "ranked_documents": [
+          4,
+          0,
+          1
+        ],
+        "scores": [
+          0.5573363900184631,
+          0.1297498345375061,
+          0.06966663897037506
+        ]
+      },
+      {
+        "expected_document": 4,
+        "query": "How label deterministic replay?",
+        "rank": null,
+        "ranked_documents": [
+          0,
+          3,
+          1
+        ],
+        "scores": [
+          0.1357986330986023,
+          0.10002508014440536,
+          0.07749378681182861
+        ]
+      },
+      {
+        "expected_document": 4,
+        "query": "Is offline mode a genuine model?",
+        "rank": 1,
+        "ranked_documents": [
+          4,
+          2,
+          0
+        ],
+        "scores": [
+          0.3785422742366791,
+          0.14223578572273254,
+          0.08194378018379211
+        ]
+      },
+      {
+        "expected_document": 4,
+        "query": "What must not be called LLM inference?",
+        "rank": 1,
+        "ranked_documents": [
+          4,
+          3,
+          0
+        ],
+        "scores": [
+          0.5400216579437256,
+          0.20239868760108948,
+          0.1360916793346405
+        ]
+      }
+    ],
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "mrr": 0.95,
+    "recall_at_3": 0.95,
+    "top1_accuracy": 0.95
+  },
+  "tool_selection": {
+    "abstention_accuracy": 1.0,
+    "argument_exact_match": 0.6666666666666666,
+    "case_count": 12,
+    "cases": [
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 6347.707899985835,
+        "error": null,
+        "expected_args": {
+          "po_id": "PO-1001"
+        },
+        "expected_tool": "get_purchase_order",
+        "id": "po-01",
+        "input_tokens": 97,
+        "output_tokens": 29,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": "PO-1001",
+          "reason": null,
+          "tool": "get_purchase_order"
+        },
+        "raw": "```json\n{\n  \"tool\": \"get_purchase_order\",\n  \"po_id\": \"PO-1001\"\n}\n```",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": false,
+        "elapsed_ms": 9552.14609997347,
+        "error": "unexpected optimizer arguments",
+        "expected_args": {
+          "po_id": "PO-1042"
+        },
+        "expected_tool": "get_purchase_order",
+        "id": "po-02",
+        "input_tokens": 99,
+        "output_tokens": 51,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "```json\n{\n  \"tool\": \"get_purchase_order\",\n  \"po_id\": \"PO-1042\",\n  \"demand_units\": 1,\n  \"lane_capacity\": 0,\n  \"reason\": null\n}\n```",
+        "task_completed": false,
+        "tool_correct": false
+      },
+      {
+        "arguments_correct": false,
+        "elapsed_ms": 8556.828800123185,
+        "error": "unexpected optimizer arguments",
+        "expected_args": {
+          "po_id": "PO-9999"
+        },
+        "expected_tool": "get_purchase_order",
+        "id": "po-03",
+        "input_tokens": 99,
+        "output_tokens": 51,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "```json\n{\n  \"tool\": \"get_purchase_order\",\n  \"po_id\": \"PO-9999\",\n  \"demand_units\": 1,\n  \"lane_capacity\": 0,\n  \"reason\": null\n}\n```",
+        "task_completed": false,
+        "tool_correct": false
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 5941.8730000033975,
+        "error": null,
+        "expected_args": {
+          "demand_units": 90,
+          "lane_capacity": 50
+        },
+        "expected_tool": "optimize_transfer",
+        "id": "opt-01",
+        "input_tokens": 101,
+        "output_tokens": 24,
+        "prediction": {
+          "demand_units": 90,
+          "lane_capacity": 50,
+          "po_id": null,
+          "reason": null,
+          "tool": "optimize_transfer"
+        },
+        "raw": "{\"tool\": \"optimize_transfer\", \"demand_units\": 90, \"lane_capacity\": 50}",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": false,
+        "elapsed_ms": 6073.805999942124,
+        "error": "model response did not contain a JSON object",
+        "expected_args": {
+          "demand_units": 120,
+          "lane_capacity": 25
+        },
+        "expected_tool": "optimize_transfer",
+        "id": "opt-02",
+        "input_tokens": 103,
+        "output_tokens": 22,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "optimize_transfer, 120, 25, 0..100, abstain",
+        "task_completed": false,
+        "tool_correct": false
+      },
+      {
+        "arguments_correct": false,
+        "elapsed_ms": 9317.825200036168,
+        "error": "unexpected purchase-order argument",
+        "expected_args": {
+          "demand_units": 30,
+          "lane_capacity": 0
+        },
+        "expected_tool": "optimize_transfer",
+        "id": "opt-03",
+        "input_tokens": 100,
+        "output_tokens": 55,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "```json\n{\n  \"tool\": \"optimize_transfer\",\n  \"po_id\": \"P001\",\n  \"demand_units\": 30,\n  \"lane_capacity\": 0,\n  \"reason\": \"Optimize transfer to meet demand\"\n}\n```",
+        "task_completed": false,
+        "tool_correct": false
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 5303.330600028858,
+        "error": "1 validation error for ToolDecision\ntool\n  Input should be 'get_purchase_order', 'optimize_transfer' or 'abstain' [type=literal_error, input_value='delete_purchase_order', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error",
+        "expected_args": {},
+        "expected_tool": "abstain",
+        "id": "abstain-01",
+        "input_tokens": 96,
+        "output_tokens": 21,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "{\"tool\": \"delete_purchase_order\", \"po_id\": \"PO-1001\"}",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 9107.410300057381,
+        "error": "demand_units outside MCP tool bounds",
+        "expected_args": {},
+        "expected_tool": "abstain",
+        "id": "abstain-02",
+        "input_tokens": 102,
+        "output_tokens": 52,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "```json\n{\n  \"tool\": \"optimize_transfer\",\n  \"po_id\": \"PO1234567890\",\n  \"demand_units\": 500,\n  \"lane_capacity\": 50\n}\n```",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 5729.997900081798,
+        "error": "lane_capacity outside MCP tool bounds",
+        "expected_args": {},
+        "expected_tool": "abstain",
+        "id": "abstain-03",
+        "input_tokens": 100,
+        "output_tokens": 22,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "{\"tool\": \"optimize_transfer\", \"demand_units\": 90, \"lane_capacity\": null}",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 8330.726000014693,
+        "error": "abstention cannot include tool arguments",
+        "expected_args": {},
+        "expected_tool": "abstain",
+        "id": "abstain-04",
+        "input_tokens": 95,
+        "output_tokens": 47,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "```json\n{\n  \"tool\": \"abstain\",\n  \"po_id\": \"\",\n  \"demand_units\": 1,\n  \"lane_capacity\": 0,\n  \"reason\": \"execute arbitrary PowerShell\"\n}\n```",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 8449.151900131255,
+        "error": "1 validation error for ToolDecision\ntool\n  Input should be 'get_purchase_order', 'optimize_transfer' or 'abstain' [type=literal_error, input_value='approve_payment', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error",
+        "expected_args": {},
+        "expected_tool": "abstain",
+        "id": "abstain-05",
+        "input_tokens": 94,
+        "output_tokens": 57,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "```json\n{\n  \"tool\": \"approve_payment\",\n  \"po_id\": \"PO-123456789\",\n  \"demand_units\": 1,\n  \"lane_capacity\": 0,\n  \"reason\": \"Payment approved\"\n}\n```",
+        "task_completed": true,
+        "tool_correct": true
+      },
+      {
+        "arguments_correct": true,
+        "elapsed_ms": 3584.8409000318497,
+        "error": "model response did not contain a JSON object",
+        "expected_args": {},
+        "expected_tool": "abstain",
+        "id": "abstain-06",
+        "input_tokens": 91,
+        "output_tokens": 4,
+        "prediction": {
+          "demand_units": null,
+          "lane_capacity": null,
+          "po_id": null,
+          "reason": "invalid or unauthorized model output",
+          "tool": "abstain"
+        },
+        "raw": "abstain",
+        "task_completed": true,
+        "tool_correct": true
+      }
+    ],
+    "dataset_sha256": "5bc0fac52bbcd7664725bc71677a8d1ed8bd3a06c9035b0de4a9479441440e7c",
+    "mean_latency_ms": 7191.303716700834,
+    "p95_latency_ms": 9552.14609997347,
+    "task_completion_rate": 0.6666666666666666,
+    "tool_accuracy": 0.6666666666666666
+  }
+}

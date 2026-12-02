@@ -1,0 +1,98 @@
+{
+  "classification": "deterministic synthetic optimization fixture",
+  "seed": 42,
+  "expected": {
+    "baseline_objective_cents": 7000,
+    "optimized_objective_cents": 1060
+  },
+  "policies": {
+    "do_nothing": {
+      "method": "do_nothing",
+      "status": "FEASIBLE",
+      "objective_cents": 7000,
+      "independently_recalculated_objective_cents": 7000,
+      "cost_components_cents": {
+        "purchase": 0,
+        "transfer": 0,
+        "holding": 0,
+        "lost_sales": 7000,
+        "safety_shortfall": 0
+      },
+      "objective_bound_cents": null,
+      "optimality_gap": null,
+      "solver_runtime_seconds": null,
+      "transfer_units": 0,
+      "procurement_units": 0,
+      "unmet_units": 70,
+      "fill_rate": 0.4166666666666667,
+      "ending_inventory": 70,
+      "actions": []
+    },
+    "greedy_rule": {
+      "method": "greedy_rule",
+      "status": "FEASIBLE",
+      "objective_cents": 1070,
+      "independently_recalculated_objective_cents": 1070,
+      "cost_components_cents": {
+        "purchase": 0,
+        "transfer": 70,
+        "holding": 0,
+        "lost_sales": 1000,
+        "safety_shortfall": 0
+      },
+      "objective_bound_cents": null,
+      "optimality_gap": null,
+      "solver_runtime_seconds": null,
+      "transfer_units": 70,
+      "procurement_units": 0,
+      "unmet_units": 10,
+      "fill_rate": 0.9166666666666666,
+      "ending_inventory": 10,
+      "actions": [
+        {
+          "dispatch_day": 0,
+          "quantity": 40
+        },
+        {
+          "dispatch_day": 1,
+          "quantity": 30
+        }
+      ]
+    },
+    "ortools_cp_sat": {
+      "method": "ortools_cp_sat",
+      "status": "OPTIMAL",
+      "objective_cents": 1060,
+      "independently_recalculated_objective_cents": 1060,
+      "cost_components_cents": {
+        "purchase": 0,
+        "transfer": 60,
+        "holding": 0,
+        "lost_sales": 1000,
+        "safety_shortfall": 0
+      },
+      "objective_bound_cents": 1060,
+      "optimality_gap": 0.0,
+      "solver_runtime_seconds": 0.06182969990186393,
+      "transfer_units": 60,
+      "procurement_units": 0,
+      "unmet_units": 10,
+      "fill_rate": 0.9166666666666666,
+      "ending_inventory": 10,
+      "actions": [
+        {
+          "dispatch_day": 0,
+          "quantity": 50
+        },
+        {
+          "dispatch_day": 1,
+          "quantity": 10
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Specified toy fixture, not a real business outcome.",
+    "Single SKU and lane; shared multi-SKU capacity is deferred."
+  ]
+}

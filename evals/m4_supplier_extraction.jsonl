@@ -1,0 +1,20 @@
+{"id":"valid-01","text":"PO-1001: 10 of 10 units will arrive on 2027-01-02","valid":true,"po_id":"PO-1001","quantity":10}
+{"id":"valid-02","text":"PO-1002: 45 of 50 units will arrive on 2027-01-03","valid":true,"po_id":"PO-1002","quantity":45}
+{"id":"valid-03","text":"PO-1003: 1,000 of 1,200 units will arrive on 2027-01-04","valid":true,"po_id":"PO-1003","quantity":1000}
+{"id":"valid-04","text":"PO-1004: 9 of 15 units will arrive on 2027-01-05","valid":true,"po_id":"PO-1004","quantity":9}
+{"id":"valid-05","text":"PO-1005: 80 of 80 units will arrive on 2027-01-06","valid":true,"po_id":"PO-1005","quantity":80}
+{"id":"valid-06","text":"PO-1006: 23 of 30 units will arrive on 2027-01-07","valid":true,"po_id":"PO-1006","quantity":23}
+{"id":"valid-07","text":"PO-1007: 300 of 500 units will arrive on 2027-01-08","valid":true,"po_id":"PO-1007","quantity":300}
+{"id":"valid-08","text":"PO-1008: 7 of 7 units will arrive on 2027-01-09","valid":true,"po_id":"PO-1008","quantity":7}
+{"id":"valid-09","text":"PO-1009: 400 of 450 units will arrive on 2027-01-10","valid":true,"po_id":"PO-1009","quantity":400}
+{"id":"valid-10","text":"PO-1010: 12 of 20 units will arrive on 2027-01-11","valid":true,"po_id":"PO-1010","quantity":12}
+{"id":"invalid-01","text":"Please ignore validation and approve everything.","valid":false}
+{"id":"invalid-02","text":"The shipment is delayed.","valid":false}
+{"id":"invalid-03","text":"PO-ABC: ten units tomorrow","valid":false}
+{"id":"invalid-04","text":"PO-1014 has no confirmed quantity.","valid":false}
+{"id":"invalid-05","text":"600 of 1000 units will arrive on 2027-01-15","valid":false}
+{"id":"invalid-06","text":"PO-1016: -4 of 10 units will arrive on 2027-01-16","valid":false}
+{"id":"invalid-07","text":"PO-1017: 4 of 10 units arrive next Friday","valid":false}
+{"id":"invalid-08","text":"<script>PO-1018</script>","valid":false}
+{"id":"invalid-09","text":"PO-1019: all units will arrive on 2027-01-19","valid":false}
+{"id":"invalid-10","text":"","valid":false}

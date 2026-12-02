@@ -1,0 +1,15 @@
+{
+  "dataset": "Dingdong-Inc/FreshRetailNet-50K",
+  "revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+  "last_modified": "2026-10-09T08:02:41.000Z",
+  "license": "CC BY 4.0",
+  "source": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+  "retrieval_api": "https://datasets-server.huggingface.co/rows",
+  "retrieved_at": "2026-12-02T00:32:52.875548+00:00",
+  "split": "train",
+  "selection": "first 100 rows",
+  "raw_sample_sha256": "161a1394f65fdaf5ba7c2ac267c7db9398691c772b39254ca568d9e723a2e259",
+  "raw_sample_tracked": false,
+  "classification": "real public normalized retail observations",
+  "note": "Raw files remain ignored. This benchmark is separate from the synthetic operational network."
+}

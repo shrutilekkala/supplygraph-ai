@@ -1,0 +1,250 @@
+{
+  "claims": {
+    "external_transactions": false,
+    "financial_impact": "scenario economics only"
+  },
+  "classification": "measured-synthetic-network",
+  "hardware": {
+    "device": "cpu",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "network": {
+    "facilities": [
+      {
+        "capacity_units": 240,
+        "facility_id": "W-NORTH",
+        "facility_type": "warehouse",
+        "sales_channels": [
+          "retail",
+          "online"
+        ]
+      },
+      {
+        "capacity_units": 220,
+        "facility_id": "W-SOUTH",
+        "facility_type": "warehouse",
+        "sales_channels": [
+          "retail"
+        ]
+      }
+    ],
+    "lanes": [
+      {
+        "daily_capacity_units": 45,
+        "destination_id": "W-SOUTH",
+        "lane_id": "NORTH-SOUTH",
+        "lead_days": 1,
+        "origin_id": "W-NORTH",
+        "unit_cost_cents": 8
+      },
+      {
+        "daily_capacity_units": 45,
+        "destination_id": "W-NORTH",
+        "lane_id": "SOUTH-NORTH",
+        "lead_days": 1,
+        "origin_id": "W-SOUTH",
+        "unit_cost_cents": 8
+      }
+    ],
+    "skus": [
+      "SKU-101",
+      "SKU-102"
+    ],
+    "supply_sources": [
+      "FACTORY-A",
+      "FACTORY-B"
+    ]
+  },
+  "policies": {
+    "do_nothing": {
+      "constraint_violations": [],
+      "ending_inventory_units": 0,
+      "inventory_holding_cost_cents": 172,
+      "lost_sales_cost_cents": 259750,
+      "method": "do_nothing",
+      "objective_bound_cents": null,
+      "objective_cents": 259922,
+      "optimality_gap": null,
+      "purchase_cost_cents": 0,
+      "service_level": 0.22452504317789293,
+      "solver_runtime_seconds": 0.00010360009036958218,
+      "solver_status": "FEASIBLE",
+      "supply_actions": [],
+      "transfer_actions": [],
+      "transportation_cost_cents": 0,
+      "unmet_demand_units": 449
+    },
+    "greedy": {
+      "constraint_violations": [],
+      "ending_inventory_units": 6,
+      "inventory_holding_cost_cents": 853,
+      "lost_sales_cost_cents": 174750,
+      "method": "greedy",
+      "objective_bound_cents": null,
+      "objective_cents": 198823,
+      "optimality_gap": null,
+      "purchase_cost_cents": 20700,
+      "service_level": 0.5077720207253886,
+      "solver_runtime_seconds": 7.439986802637577e-05,
+      "solver_status": "FEASIBLE",
+      "supply_actions": [
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 0,
+          "quantity": 70
+        },
+        {
+          "option_id": "F-B-S-101",
+          "order_day": 0,
+          "quantity": 80
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 0,
+          "quantity": 20
+        }
+      ],
+      "transfer_actions": [],
+      "transportation_cost_cents": 2520,
+      "unmet_demand_units": 285
+    },
+    "ortools_cp_sat": {
+      "constraint_violations": [],
+      "ending_inventory_units": 12,
+      "inventory_holding_cost_cents": 355,
+      "lost_sales_cost_cents": 650,
+      "method": "ortools_cp_sat",
+      "objective_bound_cents": 68268,
+      "objective_cents": 69797,
+      "optimality_gap": 0.02190638566127484,
+      "purchase_cost_cents": 62100,
+      "service_level": 0.998272884283247,
+      "solver_runtime_seconds": 10.003585800062865,
+      "solver_status": "FEASIBLE",
+      "supply_actions": [
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 0,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 1,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 2,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 3,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 4,
+          "quantity": 30
+        },
+        {
+          "option_id": "F-A-N-101",
+          "order_day": 5,
+          "quantity": 30
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 0,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 1,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 2,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 3,
+          "quantity": 30
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 4,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-A-S-102",
+          "order_day": 5,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-N-102",
+          "order_day": 0,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-N-102",
+          "order_day": 1,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-N-102",
+          "order_day": 2,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-N-102",
+          "order_day": 3,
+          "quantity": 30
+        },
+        {
+          "option_id": "F-B-N-102",
+          "order_day": 4,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-S-101",
+          "order_day": 1,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-S-101",
+          "order_day": 2,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-S-101",
+          "order_day": 3,
+          "quantity": 20
+        },
+        {
+          "option_id": "F-B-S-101",
+          "order_day": 4,
+          "quantity": 20
+        }
+      ],
+      "transfer_actions": [
+        {
+          "dispatch_day": 3,
+          "lane_id": "SOUTH-NORTH",
+          "quantity": 2,
+          "sku": "SKU-101"
+        },
+        {
+          "dispatch_day": 0,
+          "lane_id": "SOUTH-NORTH",
+          "quantity": 2,
+          "sku": "SKU-102"
+        }
+      ],
+      "transportation_cost_cents": 6692,
+      "unmet_demand_units": 1
+    }
+  },
+  "scenario_id": "m5-cpg-network-v1"
+}

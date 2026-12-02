@@ -1,0 +1,51 @@
+{
+  "acceptance": {
+    "negative_rejected": true,
+    "positive_executed": true
+  },
+  "classification": "measured-genuine-local-generative",
+  "mode": "local-qwen",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+  "negative": {
+    "error": "local model rejected supplier event: required commitment field missing",
+    "final_status": "NEEDS_REVIEW",
+    "traces": [
+      {
+        "detail": "mode=local-qwen model=Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775 status=invalid latency_ms=7423.35",
+        "node": "extract"
+      }
+    ]
+  },
+  "positive": {
+    "approved_status": "APPROVED",
+    "final_status": "EXECUTED",
+    "initial_status": "AWAITING_APPROVAL",
+    "receipt_id": "4e7d8f29-affc-5ac8-93f1-b1c460fabac8",
+    "traces": [
+      {
+        "detail": "mode=local-qwen model=Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775 status=ok latency_ms=10693.24",
+        "node": "extract"
+      },
+      {
+        "detail": "matched fixture ERP snapshot",
+        "node": "reconcile"
+      },
+      {
+        "detail": "invoked deterministic M1 OR-Tools planning service",
+        "node": "plan"
+      },
+      {
+        "detail": "schema, quantity, version and canonical hash validated",
+        "node": "validate"
+      },
+      {
+        "detail": "server-side approval bound to plan hash and snapshot",
+        "node": "approve"
+      },
+      {
+        "detail": "atomic mock ERP mutation and audit receipt",
+        "node": "execute"
+      }
+    ]
+  }
+}

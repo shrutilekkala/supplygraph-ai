@@ -1,0 +1,39 @@
+{
+  "classification": "measured-local",
+  "cloud_providers": {
+    "anthropic": "skipped-no-authorized-key-or-spend",
+    "openai": "skipped-no-authorized-key-or-spend"
+  },
+  "created_by": "scripts/run_m4_benchmark.py",
+  "dataset_sha256": "6da5f1a47e322d8a8c94ba7b27129c8df74927bdb1a17b01f60c11339ebd902a",
+  "hardware": {
+    "device": "cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel"
+  },
+  "huggingface_retrieval": [
+    {
+      "case_count": 4,
+      "load_ms": 358.3785998634994,
+      "mean_search_ms": 13.136724999640137,
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "top1_accuracy": 0.75
+    },
+    {
+      "case_count": 4,
+      "load_ms": 267.020600149408,
+      "mean_search_ms": 10.122224921360612,
+      "model_id": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+      "model_revision": "4ca70771034acceecb2e72475f72050fcdde4ddc",
+      "top1_accuracy": 0.5
+    }
+  ],
+  "offline_extraction": {
+    "accuracy": 1.0,
+    "case_count": 20,
+    "excluded_from_live_llm_scores": true,
+    "mean_latency_ms": 0.02992998342961073,
+    "schema_validity": 1.0
+  }
+}

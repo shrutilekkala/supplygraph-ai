@@ -1,0 +1,2 @@
+{"version":1,"assets":[{"path":"data/fixtures/demo_network.json","classification":"synthetic","seed":42,"license":"project-generated","contains_pii":false},{"path":"data/fixtures/supplier_event.json","classification":"synthetic fixture-provider replay","seed":42,"license":"project-generated","contains_pii":false}]}
+
