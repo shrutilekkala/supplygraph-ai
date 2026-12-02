@@ -10,6 +10,16 @@ Built with Python, LangGraph, MCP, Hugging Face, Google OR-Tools, FastAPI, Postg
 
 The application uses real-world historical demand data from FreshRetailNet-50K and a configurable supply network for validating planning decisions and sandboxed ERP execution. These two data contexts remain deliberately separate.
 
+## Product preview
+
+### Multi-echelon planning
+
+[![SupplyGraph AI multi-echelon network planner](docs/screenshots/m5-network-planner.png)](docs/screenshots/m5-network-planner.png)
+
+### Genuine local LLM execution
+
+[![SupplyGraph AI genuine local Qwen execution workflow](docs/screenshots/m4-1-genuine-local-executed.png)](docs/screenshots/m4-1-genuine-local-executed.png)
+
 ## What it demonstrates
 
 - Converts supplier communications into validated, structured disruption events.
@@ -53,6 +63,8 @@ See [`evals/reports/`](evals/reports/) for raw outputs, failure cases, provenanc
 
 Prerequisites: Python 3.12, Node.js, and PostgreSQL for database integration tests.
 
+### Windows PowerShell
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock
@@ -69,7 +81,26 @@ npm.cmd run dev --prefix frontend -- --host 127.0.0.1
 
 Open `http://127.0.0.1:5173`.
 
+### macOS/Linux
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.lock
+npm --prefix frontend ci
+```
+
+Start the API and control tower in separate terminals:
+
+```bash
+PYTHONPATH=backend .venv/bin/uvicorn app.api:app --app-dir backend --host 127.0.0.1 --port 8000
+npm --prefix frontend run dev -- --host 127.0.0.1
+```
+
+Open `http://127.0.0.1:5173`.
+
 ## Reproduce the evidence
+
+### Windows PowerShell
 
 ```powershell
 $env:PYTHONPATH='backend'
@@ -81,11 +112,24 @@ npm.cmd test --prefix frontend -- --run
 npm.cmd run build --prefix frontend
 ```
 
+### macOS/Linux
+
+```bash
+PYTHONPATH=backend .venv/bin/python -m pytest backend/tests -q
+PYTHONPATH=backend .venv/bin/python scripts/run_m1_benchmark.py
+PYTHONPATH=backend .venv/bin/python scripts/run_m4_benchmark.py
+PYTHONPATH=backend .venv/bin/python scripts/run_m5_benchmark.py
+npm --prefix frontend test -- --run
+npm --prefix frontend run build
+```
+
 The FreshRetailNet benchmark uses a pinned revision and tracked checksum. To recreate the ignored raw sample explicitly:
 
 ```powershell
 .\.venv\Scripts\python.exe scripts\download_public_data.py --rows 100 --allow-network
 ```
+
+On macOS/Linux, use `.venv/bin/python scripts/download_public_data.py --rows 100 --allow-network`.
 
 Local generative evaluation requires the separately provisioned `Qwen/Qwen2.5-0.5B-Instruct` checkpoint; the model weights are intentionally not committed. Cloud OpenAI and Anthropic adapters are configurable, but live cloud inference is not claimed.
 
